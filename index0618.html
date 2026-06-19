@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精品咖啡卡片</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        .card {
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+        }
+        .button {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>衣索比亞 紫風鈴</h2>
+        <p>風味：藍莓、葡萄、薰衣草</p>
+        <p>價格：$450</p>
+        <button class="button" onclick="alertOrder()">點我訂購</button>
+    </div>
+
+    <script>
+        function alertOrder() {
+            alert("確定訂購！正在為您現磨沖煮一杯紫風鈴...☕️");
+        }
+    </script>
+</body>
+</html>
